@@ -20,8 +20,10 @@ npm install simply-eco
 
 ```js
 const client = <your Discord client>
+
 //Import package
 const economy = require("simply-eco");
+
 //create new economy() Class
 client.eco = new economy.eco("YOUR MONGODB URI")
 
@@ -32,8 +34,10 @@ client.eco.<Method>(<Options>); //return -> Promise ->
 
 ```js
 const client = <your Discord Client>
+
 //Import package
 const economy = require("simply-eco");
+
 //create new economy() Class
 
 client.eco = new economy.eco('YOUR MONGODB URI', {
